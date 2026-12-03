@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+logs/*.log
+logs/*.log.*
+
+.env
+!/.env.example
+
+# Keep sample data intentionally committed, but ignore local exports.
+data/*.bak
+data/*.tmp

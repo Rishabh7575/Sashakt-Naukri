@@ -1,0 +1,1 @@
+"""HR outreach automation package."""

@@ -1,0 +1,32 @@
+Awesome! The app is running perfectly. Here is exactly what you need to fill in and how to format your Excel file:
+
+1. Email Credentials
+Your Name: The name you want to appear as the sender (e.g., Rishabh Kumar).
+Gmail Address: Your standard Gmail address.
+App Password: Your 16-character Gmail App Password. (Note: You cannot use your normal Gmail password here. You must generate an App Password from your Google Account > Security > 2-Step Verification > App passwords).
+2. The Excel (or CSV) Format
+Your Excel (.xlsx) or CSV file must have these column names in the very first row (header row):
+
+name	email	company
+Priya Sharma	
+
+priya@example.com
+Acme Corp
+Rahul Mehta	
+
+rahul@abc.com
+ABC Ltd
+Rules for the Excel file:
+
+The column names must be exactly name, email, and company (all lowercase).
+You can leave the rest of the sheet blank. When the app sends an email, it will automatically create new columns (like status and last_sent_at) to track who it has already emailed so you never accidentally email the same person twice!
+3. Files Selection
+Click Browse for each:
+
+Contacts: Select your Excel (.xlsx) or CSV file containing the HR contacts.
+Resume: Select your resume PDF.
+4. How to Use the Buttons
+Send Test Email: Click this first! It will send 1 email directly to yourself (using your own Gmail Address) so you can verify that the login works, the email template looks good, and the resume is attached properly.
+Dry Run Mode (Checkbox): Keep this checked if you want to simulate a run. The app will pretend to send emails and show you the logs, but won't actually send anything.
+Start Automation: When you're ready, uncheck "Dry Run Mode" and click Start Automation. Sit back and watch the live console as it emails everyone in your Excel sheet!
+12:11 AM
